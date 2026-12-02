@@ -32,39 +32,39 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-01 by EU customs exchange rates (euro area) — 29 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-12-01 by EU customs exchange rates (euro area) — 29 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | AUD | customs | 1.5971 |
-| EUR | BRL | customs | 5.6432 |
-| EUR | CAD | customs | 1.5779 |
-| EUR | CHF | customs | 0.9256 |
-| EUR | CNY | customs | 7.4999 |
-| EUR | CZK | customs | 24.262 |
-| EUR | DKK | customs | 7.4746 |
-| EUR | GBP | customs | 0.83825 |
-| EUR | HKD | customs | 8.8155 |
-| EUR | HUF | customs | 365 |
-| EUR | IDR | customs | 20269.17 |
-| EUR | ILS | customs | 3.4726 |
-| EUR | INR | customs | 106.1265 |
-| EUR | ISK | customs | 136.2 |
-| EUR | JPY | customs | 177.36 |
-| EUR | KRW | customs | 1489.15 |
-| EUR | MXN | customs | 20.7632 |
-| EUR | MYR | customs | 4.5843 |
-| EUR | NOK | customs | 10.512 |
-| EUR | NZD | customs | 1.9735 |
-| EUR | PHP | customs | 71.121 |
-| EUR | PLN | customs | 4.3635 |
-| EUR | RON | customs | 5.3365 |
-| EUR | SEK | customs | 11.0975 |
-| EUR | SGD | customs | 1.4348 |
-| EUR | THB | customs | 37.718 |
-| EUR | TRY | customs | 55.7233 |
-| EUR | USD | customs | 1.1234 |
-| EUR | ZAR | customs | 18.393 |
+| EUR | AUD | customs | 1.6294 |
+| EUR | BRL | customs | 6.3818 |
+| EUR | CAD | customs | 1.569 |
+| EUR | CHF | customs | 0.9243 |
+| EUR | CNY | customs | 7.3126 |
+| EUR | CZK | customs | 24.386 |
+| EUR | DKK | customs | 7.4744 |
+| EUR | GBP | customs | 0.8329 |
+| EUR | HKD | customs | 8.6063 |
+| EUR | HUF | customs | 368.4 |
+| EUR | IDR | customs | 20020.71 |
+| EUR | ILS | customs | 3.5798 |
+| EUR | INR | customs | 102.4905 |
+| EUR | ISK | customs | 137 |
+| EUR | JPY | customs | 174.85 |
+| EUR | KRW | customs | 1461.3 |
+| EUR | MXN | customs | 20.3738 |
+| EUR | MYR | customs | 4.5144 |
+| EUR | NOK | customs | 10.6045 |
+| EUR | NZD | customs | 1.9951 |
+| EUR | PHP | customs | 69.832 |
+| EUR | PLN | customs | 4.4118 |
+| EUR | RON | customs | 5.3467 |
+| EUR | SEK | customs | 11.143 |
+| EUR | SGD | customs | 1.4144 |
+| EUR | THB | customs | 37.264 |
+| EUR | TRY | customs | 55.3197 |
+| EUR | USD | customs | 1.0968 |
+| EUR | ZAR | customs | 18.8897 |
 
 </details>
 
